@@ -536,3 +536,5 @@ x=OrchestrationState.IDLE
 y=OrchestrationState.RUNNING
 z=OrchestrationState.FAILED
 print("Current Orchestration State:", x)
+print("Current Orchestration State:", y)
+print("Current Orchestration State:", z)
