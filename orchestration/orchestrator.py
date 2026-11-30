@@ -531,3 +531,8 @@ class Orchestrator:
         Return the current orchestration state.
         """
         return self.state
+
+x=OrchestrationState.IDLE
+y=OrchestrationState.RUNNING
+z=OrchestrationState.FAILED
+print("Current Orchestration State:", x)
