@@ -533,3 +533,4 @@ class Orchestrator:
         return self.state
 
 print("Orchestrator module loaded successfully.")
+print("Current state:", OrchestrationState.IDLE)
