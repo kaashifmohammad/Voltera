@@ -531,6 +531,4 @@ class Orchestrator:
         Return the current orchestration state.
         """
         return self.state
-
-print("Volteras orchestrator!")
 print("Orchestrator module loaded. Current state:", Orchestrator().get_state())
