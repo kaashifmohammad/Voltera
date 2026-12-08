@@ -533,3 +533,4 @@ class Orchestrator:
         return self.state
 
 print("Volteras orchestrator!")
+print("Orchestrator module loaded. Current state:", Orchestrator().get_state())
