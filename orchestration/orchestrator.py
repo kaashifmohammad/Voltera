@@ -533,3 +533,4 @@ class Orchestrator:
         return self.state
 
 print("This is voltera's orchestrator")
+print("Current state:", OrchestrationState.IDLE)
