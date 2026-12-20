@@ -533,3 +533,4 @@ class Orchestrator:
         return self.state
     
 print("Orchestrator module loaded. Ready to orchestrate intelligence.")
+print("Current state:", OrchestrationState.IDLE)
