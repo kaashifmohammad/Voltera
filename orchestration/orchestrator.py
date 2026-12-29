@@ -530,6 +530,4 @@ class Orchestrator:
         """
         Return the current orchestration state.
         """
-        return self.state
-
-print("Orchestrator module loaded successfully.")
+        return self.state 
