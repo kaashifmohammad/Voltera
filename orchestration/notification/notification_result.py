@@ -7,14 +7,17 @@ class NotificationOrchestrationResult:
     """
     Result produced by VOLTERA's Notification Orchestration layer.
 
-    This layer coordinates notification delivery but does not
-    reimplement notification rules, personalization, cooldowns,
-    quiet hours, or gaming-mode logic.
+    Preserves recommendation, notification delivery details,
+    and upstream intelligence context for traceability.
+
+    Notification rules remain inside NotificationManager.
     """
 
     recommendation: Optional[Dict[str, Any]] = None
 
     notification: Optional[Dict[str, Any]] = None
+
+    context: Optional[Dict[str, Any]] = None
 
     attempted: bool = False
 
@@ -40,6 +43,11 @@ class NotificationOrchestrationResult:
                 dict(self.notification)
                 if isinstance(self.notification, dict)
                 else self.notification
+            ),
+            "context": (
+                dict(self.context)
+                if isinstance(self.context, dict)
+                else self.context
             ),
             "attempted": self.attempted,
             "sent": self.sent,
